@@ -1,0 +1,10 @@
+.idea
+target
+node_modules
+.env
+.next
+.env.properties
+.env.local
+.env.local.properties
+.env.properties
+.env.local.properties
