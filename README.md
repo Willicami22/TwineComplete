@@ -365,7 +365,6 @@ MONGO_URI
 
 ## 12. Video Demo
 
-> _(Embed or link your video demonstration here. Recommended length: 5–8 minutes.)_
 >
 > The video covers:
 > - Login and logout with Auth0
@@ -374,5 +373,9 @@ MONGO_URI
 > - Retrieving user info via `/api/me`
 > - Brief walkthrough of the architecture and Auth0 security configuration
 >
-> **[Watch the demo](YOUR_VIDEO_URL_HERE)**
+> 
+
+https://github.com/user-attachments/assets/99fc4ed7-3d5f-4362-8bd8-b79cba7e78c8
+
+
 
