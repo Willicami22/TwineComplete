@@ -6,6 +6,12 @@ A simplified Twitter-like platform that lets authenticated users create short po
 
 ---
 
+## Integrantes
+
+- Juan Felipe Rangel Rodriguez
+- Santiago Suarez Puchigay
+- William Camilo Hernandez Deaza
+
 ## Table of Contents
 
 1. [Project Description](#1-project-description)
